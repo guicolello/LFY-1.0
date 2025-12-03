@@ -1,0 +1,34 @@
+@import url(reset.css);
+@import url(header.css);
+@import url(banner.css);
+@import url(carrosel.css);
+@import url(card.css);
+@import url(topicos.css);
+@import url(contato.css);
+@import url(rodape.css);
+
+:root {
+    --cor-de-fundo: #EBECEE;
+    --branco: #ffffff;
+    --preto: #000000;
+    --laranja: #EB9B00;
+    --azul-degrade: linear-gradient(to right, #2F596B, #498BA7);
+    --azul: #2F596B;
+    --azul-secundario: #1C3641;
+    --azul-terciario: #498BA7;
+    --azul-quaternario: #67C3EB;
+    --complementar-primario: #FFDBB1;
+    --fonte-principal: "Poppins";
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    font-weight: 400;
+}

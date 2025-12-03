@@ -1,0 +1,98 @@
+.topicos {
+    background: var(--azul-degrade);
+    text-align: center;
+    padding: 1em 0;
+}
+
+.topicos__titulo {
+    color: var(--branco);
+    font-size: 16;
+    font-weight: 700;
+    margin: 0.5em;
+}
+
+.topicos__lista{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.topicos-lista-itens-curinga {
+    display: none;
+}
+
+.topicos-lista-item {
+    margin: 2em 0.8em;
+}
+
+.topicos-lista-link {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--azul);
+    background-color: #b8e6ff;
+    border-radius: 6px;
+    padding: 1.2em;
+}
+
+@media screen and (min-width: 960px) {
+
+    .topicos {
+        padding: 1em 8em;
+    }
+
+    .topicos__titulo {
+        font-size: 36px;
+        padding-top: 0.7em;
+        padding-bottom: 0.7em;
+    }
+
+    .topicos__lista {
+        justify-content: space-between;
+    }
+
+    .topicos-lista-item {
+        margin: 2.5em 0em;
+    }
+
+    .topicos-lista-link {
+        font-size: 24px;
+    }
+
+    .topicos-lista-item-parte-2 {
+        display: none;
+    }
+
+    .topicos-lista-itens-curinga {
+        display: flex;
+    }
+
+    .topicos-lista-link {
+        font-size: 24px;
+    }
+}
+
+@media screen and (min-width: 1620px) {
+
+    .topicos {
+        padding: 5em 0;
+        padding-bottom: 5.5em;
+    }
+
+    .topicos__titulo {
+        padding-top: none;
+    }
+
+
+    .topicos__lista {
+        padding: 0 40vh;
+    }
+
+    .topicos__lista {
+        justify-content: space-between;
+    }
+
+    .topicos-lista-link {
+        border-radius: none;
+    }
+}
